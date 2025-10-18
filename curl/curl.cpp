@@ -50,7 +50,7 @@ int main()
 			string Response;
 			headers = curl_slist_append(headers, "Content-Type: application/json");
 			headers = curl_slist_append(headers,
-				"X-goog-api-key: AIzaSyC288yaAXFafYB9YzgcsVy5I0BstdVg60A");
+				"X-goog-api-key: Your API key");
 			curl_easy_setopt(curl, CURLOPT_HTTPHEADER, headers);
 			curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, write_callback);
 			curl_easy_setopt(curl, CURLOPT_WRITEDATA, &Response);
